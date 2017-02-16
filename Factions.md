@@ -3,9 +3,9 @@ Different factions for BLUFOR and OPFOR can be chosen during mission setup. The 
 Buyables for each faction depending on side (click the *EAST* tab on the bottom) can be found [here (Google Docs)](https://docs.google.com/spreadsheets/d/1w11wbEgCwPNKWOaUPZlpDI1xXoBMm5X9WyYgqM6s26w/edit?usp=sharing).
 
 playable:
-* USA - Army
-* Russia - MSV
-* Independent - PMC
+* [USA - Army](USA-Army)
+* [Russia - MSV](RUS-MSV)
+* [Independent - PMC](IND-PMC)
 
 planned:
 * Germany - Heer
