@@ -40,3 +40,9 @@ These optional addons are required for the listed factions:
 
 **Drugs in the *Dealer's* inventory:**
 ![](http://i.imgur.com/AoB0YpU.jpg)
+
+## Credits
+### Creative Commons
+https://creativecommons.org/licenses/by/3.0/
+
+1. City icon in logo: *City* by Made Somewhere from the Noun Project

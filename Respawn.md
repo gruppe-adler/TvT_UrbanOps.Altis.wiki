@@ -10,3 +10,10 @@ BLUFOR can respawn on their *Commandvehicles*. Respawning on a *Commandvehicle* 
 
 ## OPFOR
 The *Location* is divided into four even sectors. Team leaders can choose a respawn position inside a sector as long as there are more OPFOR units that BLUFOR units in that sector. The actual respawn position might deviate from the chosen position. The game will try to find a position that is at least X meters away from all BLUFOR units in the area. It will also try to spawn the whole group inside a building.
+
+## Pictures
+**An active and an inactive Commandvehicle:**
+![](http://i.imgur.com/1ZJhQLg.jpg)
+
+**The western sectors are blocked for OPFOR respawn:**
+![](https://i.imgur.com/FeY2RbD.jpg)
