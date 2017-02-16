@@ -25,22 +25,6 @@ These optional addons give civilians a lot more variety:
 These optional addons are required for the listed factions:
 * [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/) - needed for PMC faction
 
-## Pictures
-**OPFOR commander is choosing a location:**
-![](http://i.imgur.com/bYgqxTH.jpg)
-
-**BLUFOR commander is choosing a start position outside the *Respawn Zone***
-![](http://i.imgur.com/2Rf5cOX.jpg)
-
-**Buy menu on a *Commandvehicle*:**
-![](http://i.imgur.com/Dr8qG8a.jpg)
-
-**Two *Commandvehicles* near BLUFOR spawn, one inside, one outside the *Respawn Zone*:**
-![](http://i.imgur.com/1ZJhQLg.jpg)
-
-**Drugs in the *Dealer's* inventory:**
-![](http://i.imgur.com/AoB0YpU.jpg)
-
 ## Credits
 ### Creative Commons
 https://creativecommons.org/licenses/by/3.0/

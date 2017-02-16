@@ -10,3 +10,6 @@ Urban Ops
 * [[Parameters]]
 
 ### [[Factions]]
+* [[USA-Army]]
+* [[RUS-MSV]]
+* [[IND-PMC]]

@@ -27,3 +27,16 @@ BLUFOR wins when:
 OPFOR wins when:
 * all BLUFOR units (including AI) have been eliminated and BLUFOR is unable to respawn
 * the *Location* has been defended for X minutes (*DefenseTime*)
+
+## Pictures
+**OPFOR commander is choosing a location:**
+![](http://i.imgur.com/bYgqxTH.jpg)
+
+**BLUFOR commander is choosing a start position outside the *Respawn Zone***
+![](http://i.imgur.com/2Rf5cOX.jpg)
+
+**Buy menu on a *Commandvehicle*:**
+![](http://i.imgur.com/Dr8qG8a.jpg)
+
+**Drugs in the *Dealer's* inventory:**
+![](http://i.imgur.com/AoB0YpU.jpg)
