@@ -11,5 +11,11 @@
 * limited access to vehicles
 * unable to buy a second *Commandvehicle*
 
+## Dependencies
+These are needed to run this faction:
+* [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/)
+
+
+
 ## Pictures
 ![](https://i.imgur.com/Wz7PXIj.jpg)
