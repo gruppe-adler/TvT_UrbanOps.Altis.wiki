@@ -6,6 +6,7 @@ playable:
 * [USA - Army](USA-Army)
 * [Russia - MSV](RUS-MSV)
 * [Independent - PMC](IND-PMC)
+* [Independent - Middle Eastern Terrorists](IND-Middle-Eastern-Terrorists)
 
 planned:
 * Germany - Heer
