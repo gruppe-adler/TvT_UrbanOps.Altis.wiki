@@ -12,5 +12,6 @@
 ## Dependencies
 These addons are needed to run this faction:
 * [Project Opfor](https://forums.bistudio.com/topic/193185-project-opfor/)
+
 ## Pictures
 ![](http://i.imgur.com/NuZkDMa.png)
