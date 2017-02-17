@@ -24,6 +24,7 @@ These optional addons give civilians a lot more variety:
 
 These optional addons are required for the listed factions:
 * [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/) - needed for PMC faction
+* [Project Opfor](https://forums.bistudio.com/topic/193185-project-opfor/) - needed for Middle Eastern Terrorists faction
 
 ## Credits
 ### Creative Commons
