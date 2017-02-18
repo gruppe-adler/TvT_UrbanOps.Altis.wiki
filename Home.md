@@ -12,7 +12,7 @@ Check out the pages in the sidebar for more information.
 ## Dependencies
 These addons are required to run the scenario:
 * [CBA](https://github.com/CBATeam/CBA_A3/releases)
-* [ACE](https://github.com/acemod/ACE3/releases)
+* [ACE](https://github.com/acemod/ACE3/releases) - (unlocked uniforms from the optionals folder recommended)
 * [RHS: AFRF](http://www.rhsmods.org/mod/1)
 * [RHS: USAF](http://www.rhsmods.org/mod/2)
 * [RHS: GREF](http://www.rhsmods.org/mod/3)
