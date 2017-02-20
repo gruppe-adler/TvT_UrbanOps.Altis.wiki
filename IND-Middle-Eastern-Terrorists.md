@@ -1,6 +1,7 @@
 ## Strengths
 * cheap IEDs and tripwire mines
 * cheap AI units
+* access to lock pick set (unlock enemy and civilian vehicles)
 
 ## Weaknesses
 * only improvised fortifications
