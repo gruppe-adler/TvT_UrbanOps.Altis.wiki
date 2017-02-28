@@ -11,4 +11,3 @@ playable:
 
 planned:
 * Independent - Eastern European Rebels
-* Independent - Islamic Terrorists
