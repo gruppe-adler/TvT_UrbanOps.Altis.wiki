@@ -7,8 +7,8 @@ playable:
 * [Russia - MSV](RUS-MSV)
 * [Independent - PMC](IND-PMC)
 * [Independent - Middle Eastern Terrorists](IND-Middle-Eastern-Terrorists)
+* [GER - Heer](GER-Heer)
 
 planned:
-* Germany - Heer
 * Independent - Eastern European Rebels
 * Independent - Islamic Terrorists
