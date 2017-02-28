@@ -1,6 +1,7 @@
 ## Strengths
 * cheap IEDs and tripwire mines
 * cheap AI units
+* access to lock pick set (unlock enemy and civilian vehicles)
 
 ## Weaknesses
 * only improvised fortifications
@@ -8,6 +9,10 @@
 * no heavy vehicles
 * no helicopter
 * no Blue Force Tracking
+
+## Dependencies
+These addons are needed to run this faction:
+* [Project Opfor](https://forums.bistudio.com/topic/193185-project-opfor/)
 
 ## Pictures
 ![](http://i.imgur.com/NuZkDMa.png)
