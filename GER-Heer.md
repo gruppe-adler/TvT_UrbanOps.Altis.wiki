@@ -2,6 +2,7 @@
 * overall strong vehicles
 * best vehicle MG in the game (Dingo MG3)
 * strong default AT launchers (AT4)
+* most affordable helicopter in the game (MH-6)
 
 ## Weaknesses
 * weaker default rifles (G36 KV)
