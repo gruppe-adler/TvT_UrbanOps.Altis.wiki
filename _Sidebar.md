@@ -12,6 +12,7 @@ Urban Ops
 ### [[Factions]]
 * [[USA-Army]]
 * [[RUS-MSV]]
+* [[IND-Eastern-European-Nationalists]]
 * [[IND-PMC]]
 * [[IND-Middle-Eastern-Terrorists]]
 * [[GER-Heer]]
