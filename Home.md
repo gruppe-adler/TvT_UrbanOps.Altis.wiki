@@ -29,15 +29,41 @@ Some factions require extra addons:
 #### PMC
 * [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/)
 
-#### Middle Eastern Terrorists 
+#### Middle Eastern Terrorists
 * [Project Opfor](https://forums.bistudio.com/topic/193185-project-opfor/)
 
-#### German Heer 
+#### German Heer
 * [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/)
 * [ARC Ger](https://forums.bistudio.com/topic/157621-arc-nato-offensive-mods-units-vehicles/)
 * [Apex Expansion](https://arma3.com/apex)
 * [RHS SAF](http://www.rhsmods.org/mod/4)
 * Gruppe Adler Mod
+
+## Maps
+These maps are currently configured. If you would like to add your own map, see [[building from source]].
+
+display name     | world name
+-----------------|-----------------
+Altis            | Altis
+Beketov          | Beketov
+Chernarus        | Chernarus
+Chernarus Summer | Chernarus_Summer
+Chernarus Winter | Chernarus_winter
+Ramahdi          | Intro
+Falluhjah        | fallujah
+Fata             | fata
+Celle            | mbg_celle2
+Porto            | Porto
+Stratis          | Stratis
+United Sarahni   | Sara_dbe1
+Shapur           | Shapur_BAF
+Takistan         | Takistan
+Tanoa            | Tanoa
+Utes             | utes
+Valtatie 5       | vt5
+Bystrica         | Woodland_ACR
+Zargabad         | Zargabad
+
 
 ## Credits
 ### Creative Commons
