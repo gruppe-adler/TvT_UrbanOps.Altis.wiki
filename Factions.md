@@ -7,8 +7,10 @@ Buyables for each faction depending on side (click the *EAST* tab on the bottom)
 Some factions require extra addons. See below:
 
 #### [USA - Army](USA-Army)
+* only [base addons](https://github.com/gruppe-adler/TvT_UrbanOps.Altis/wiki#dependencies) needed
 
 #### [Russia - MSV](RUS-MSV)
+* only [base addons](https://github.com/gruppe-adler/TvT_UrbanOps.Altis/wiki#dependencies) needed
 
 #### [Independent - Eastern European Nationalists](IND-Eastern-European-Nationalists)
 * [FHQ Accessories](http://forums.bistudio.com/showthread.php?153794-FHQ-Accessories-pack)
