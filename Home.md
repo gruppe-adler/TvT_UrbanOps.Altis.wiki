@@ -25,9 +25,19 @@ These optional addons give civilians a lot more variety:
 
 ### Factions (optional)
 Some factions require extra addons:
-* PMC - [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/)
-* Middle Eastern Terrorists - [Project Opfor](https://forums.bistudio.com/topic/193185-project-opfor/)
-* German Heer - [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/), [ARC Ger](https://forums.bistudio.com/topic/157621-arc-nato-offensive-mods-units-vehicles/), [Apex Expansion](https://arma3.com/apex), [RHS SAF](http://www.rhsmods.org/mod/4), Gruppe Adler Mod
+
+#### PMC
+* [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/)
+
+#### Middle Eastern Terrorists 
+* [Project Opfor](https://forums.bistudio.com/topic/193185-project-opfor/)
+
+#### German Heer 
+* [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/)
+* [ARC Ger](https://forums.bistudio.com/topic/157621-arc-nato-offensive-mods-units-vehicles/)
+* [Apex Expansion](https://arma3.com/apex)
+* [RHS SAF](http://www.rhsmods.org/mod/4)
+* Gruppe Adler Mod
 
 ## Credits
 ### Creative Commons
