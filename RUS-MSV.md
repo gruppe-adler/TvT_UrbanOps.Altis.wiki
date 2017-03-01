@@ -1,7 +1,6 @@
 ## Strengths
-* solid camo
 * access to BRDM-2
-* access to static SPG-9M
+* access to propaganda towers
 
 ## Weaknesses
 * small arms are on the weaker side

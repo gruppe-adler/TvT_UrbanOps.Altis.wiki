@@ -4,7 +4,7 @@
 
 ## Weaknesses
 * expensive helicopter
-* camo is too bright for some terrains
+* no specialized camo for desert/woodland
 
 ## Dependencies
 Only the [base addons](https://github.com/gruppe-adler/TvT_UrbanOps.Altis/wiki#dependencies) are needed.

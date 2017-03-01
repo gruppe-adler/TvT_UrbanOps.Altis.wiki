@@ -6,6 +6,7 @@
 ## Weaknesses
 * only improvised fortifications
 * weakest equipment of all factions
+* no specialized camo for desert/woodland
 * no heavy vehicles
 * no helicopter
 * no Blue Force Tracking
