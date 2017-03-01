@@ -1,5 +1,5 @@
 ## Strengths
-* access to the most affordable and versatile helicopter (MELB)
+* access to the most versatile helicopter (MELB)
 * default loadouts with suppressors and nightvision
 * stun grenades
 * stun- and HE-grenades for UGL
