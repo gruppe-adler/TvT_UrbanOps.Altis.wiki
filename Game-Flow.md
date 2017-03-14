@@ -19,6 +19,9 @@ The *Dealer* will most likely have his shop in a building of some sort. He will 
 ### BLUFOR
 BLUFOR wins when:
 * all OPFOR units (including AI) have been eliminated and OPFOR is unable to respawn
+
+OR
+* BLUFOR has placed a flag in all marked areas
 * BLUFOR controls the *Location* for X minutes (*CaptureTime*)
   * BLUFOR is in control when the ratio of BLUFOR units to OPFOR units (including AI) is at X:Y (*ControlRatio*)
   * if BLUFOR loses control, the capture time needed to win is not reset
@@ -26,7 +29,10 @@ BLUFOR wins when:
 ### OPFOR
 OPFOR wins when:
 * all BLUFOR units (including AI) have been eliminated and BLUFOR is unable to respawn
+
+OR
 * the *Location* has been defended for X minutes (*DefenseTime*)
+* BLUFOR is not in control
 
 ## Pictures
 **OPFOR commander is choosing a location:**
