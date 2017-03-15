@@ -5,7 +5,7 @@ BLUFOR can win by simply eliminating all OPFOR players and disabling their respa
 * if the OPFOR Respawn mission parameter is enabled (default), kill the *Dealer*
 
 ## Controlling the *Location*
-To win by control, BLUFOR has to erect three flag poles and have higher force concentration than OPFOR inside the location area. The flags have to be placed at three randomly generated positions inside the area. OPFOR does not know these positions. OPFOR can not destroy these flags.
+To win by control, BLUFOR has to erect three flag poles and have higher force concentration than OPFOR inside the location area. The flags have to be placed at three randomly generated positions inside the area. OPFOR does not know these positions. OPFOR can not destroy these flags. Every BLUFOR player has 3 flags in their fortification inventory (ACE-Selfinteraction → Equipment → Fortifications).
 
 * place a flag in all marked areas
 * control the *Location* for X minutes (*CaptureTime*)
