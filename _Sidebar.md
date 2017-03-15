@@ -5,6 +5,7 @@ Urban Ops
 
 * [[Home]]
 * [[Game-Flow]]
+* [[Win-Conditions-BLUFOR]]
 * [[Respawn]]
 * [[Civilians]]
 * [[Parameters]]
