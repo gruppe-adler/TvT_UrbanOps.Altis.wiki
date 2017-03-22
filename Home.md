@@ -1,5 +1,5 @@
 Urban Ops is a dynamic seize/defend mission for all maps.  
-OPFOR chooses a city that they will have to defend for X minutes (*Capture Time*), while BLUFOR tries to capture it. Both teams have to be careful not to hurt any civilians or else they might start helping the opponent.
+OPFOR chooses a city that they will have to defend for X minutes ([*CaptureTime*](Parameters)), while BLUFOR tries to capture it. Both teams have to be careful not to hurt any civilians or else they might start helping the opponent.
 
 Check out the pages in the sidebar for more information.
 
