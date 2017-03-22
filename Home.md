@@ -3,7 +3,7 @@ OPFOR chooses a city that they will have to defend for X minutes (*Capture Time*
 
 Check out the pages in the sidebar for more information.
 
-[*DefenseTime*](Parameters.md)
+[*DefenseTime*](Parameters)
 
 ## Info
 * Gamemode: TvT - seize/defend
