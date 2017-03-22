@@ -1,9 +1,6 @@
 Download the source of the [latest release](https://github.com/gruppe-adler/TvT_UrbanOps.Altis/releases), extract it and run the included *build.sh* script. This will create .pbo files for all maps in a folder called *tmp-build* next to your source folder.
 
-## Example
-[GitHub Desktop](https://desktop.github.com/) comes with Bash emulation. Click on the little cog in the top right corner of the window to open the *Git Shell*. Navigate to the source directory and type:
-
-`bash build.sh`
+[GitHub Desktop](https://desktop.github.com/) comes with Bash emulation. Click on the little cog in the top right corner of the window to open the *Git Shell*. Navigate to the source directory and type: `bash build.sh`
 
 ## Adding your own maps
 To add your own map you need to do two things: Add it to the build script and create a config for the mission.
