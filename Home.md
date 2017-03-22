@@ -3,6 +3,8 @@ OPFOR chooses a city that they will have to defend for X minutes (*Capture Time*
 
 Check out the pages in the sidebar for more information.
 
+[*DefenseTime*](Parameters.md)
+
 ## Info
 * Gamemode: TvT - seize/defend
 * Map: Can be used on all maps that are included in [cfgIslands](https://github.com/gruppe-adler/TvT_UrbanOps.Altis/blob/master/cfgIslands.hpp)
