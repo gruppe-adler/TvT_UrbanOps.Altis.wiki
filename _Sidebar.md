@@ -10,6 +10,7 @@ Urban Ops
 * [[Respawn]]
 * [[Civilians]]
 * [[Parameters]]
+* [[Building-from-source]]
 
 ### [[Factions]]
 * [[USA-Army]]
