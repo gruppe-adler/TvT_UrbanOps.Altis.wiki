@@ -21,13 +21,15 @@ locationBlacklist | A list of all locations on the map that should not be availa
 
 ### Example
 ```sqf
-displayName = "Altis";
-type = "mediterranean";
-isWoodland = true;
-spawnPosBlu[] = {8454.05,25140.7,0};
-spawnPosOpf[] = {8712.9,25205.4,0};
-locationBlacklist[] = {
-    "AAC airfield",
-    "Agios Georgios"
-};    
+class Altis {
+    displayName = "Altis";
+    type = "mediterranean";
+    isWoodland = true;
+    spawnPosBlu[] = {8454.05,25140.7,0};
+    spawnPosOpf[] = {8712.9,25205.4,0};
+    locationBlacklist[] = {
+        "AAC airfield",
+        "Agios Georgios"
+    };    
+};
 ```
