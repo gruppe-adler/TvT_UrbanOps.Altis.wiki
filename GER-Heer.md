@@ -1,9 +1,9 @@
-Rifle: G36KV  
-Handgun: M9  
-LMG: FN Minimi  
-Launcher: M136  
-Camo Woodland: Flecktarn  
-Camo Desert: Tropentarn
+Rifle: __G36KV__  
+Handgun: __M9__  
+LMG: __FN Minimi__  
+Launcher: __M136__  
+Camo Woodland: __Flecktarn__  
+Camo Desert: __Tropentarn__
 
 ## Strengths
 * overall strong vehicles
