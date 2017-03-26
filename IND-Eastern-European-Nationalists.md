@@ -1,9 +1,9 @@
-Rifle: AK variants  
+Rifle: __AK variants__  
 Handgun: none  
-LMG: PKM  
-Launcher: RPG26  
-Camo Woodland: Woodland Rebel  
-Camo Desert: Woodland Rebel
+LMG: __PKM__  
+Launcher: __RPG26__  
+Camo Woodland: __Woodland Rebel__  
+Camo Desert: __Woodland Rebel__
 
 ## Strengths
 * access to static SPG-9M and SPG-9 UAZ

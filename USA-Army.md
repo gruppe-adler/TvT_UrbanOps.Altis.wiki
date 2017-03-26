@@ -1,9 +1,9 @@
-Rifle: M4A1  
-Handgun: M9  
-LMG: M249  
-Launcher: M136  
-Camo Woodland: OCP  
-Camo Desert: OCP
+Rifle: __M4A1__  
+Handgun: __M9__  
+LMG: __M249__  
+Launcher: __M136__  
+Camo Woodland: __OCP__  
+Camo Desert: __OCP__  
 
 ## Strengths
 * solid small arms and launchers

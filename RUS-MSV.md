@@ -1,9 +1,9 @@
-Rifle: AK74M  
+Rifle: __AK74M__  
 Handgun: none  
-LMG: PKP  
-Launcher: RPG26  
-Camo Woodland: Flora  
-Camo Desert: EMR Desert
+LMG: __PKP__  
+Launcher: __RPG26__  
+Camo Woodland: __Flora__  
+Camo Desert: __EMR Desert__  
 
 ## Strengths
 * access to BRDM-2

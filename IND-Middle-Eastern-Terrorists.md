@@ -1,9 +1,9 @@
-Rifle: Mosin-Nagant  
+Rifle: __Mosin-Nagant__  
 Handgun: none  
-LMG: AKM  
-Launcher: RPG26  
-Camo Woodland: Desert Insurgent  
-Camo Desert: Desert Insurgent
+LMG: __AKM__  
+Launcher: __RPG26__  
+Camo Woodland: __Desert Insurgent__  
+Camo Desert: __Desert Insurgent__  
 
 ## Strengths
 * cheap IEDs and tripwire mines
