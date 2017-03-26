@@ -1,3 +1,10 @@
+Rifle: AK variants  
+Handgun: none  
+LMG: PKM  
+Launcher: RPG26  
+Camo Woodland: Woodland Rebel  
+Camo Desert: Woodland Rebel
+
 ## Strengths
 * access to static SPG-9M and SPG-9 UAZ
 * access to strong AI units

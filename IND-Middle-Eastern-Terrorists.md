@@ -1,3 +1,10 @@
+Rifle: Mosin-Nagant  
+Handgun: none  
+LMG: AKM  
+Launcher: RPG26  
+Camo Woodland: Desert Insurgent  
+Camo Desert: Desert Insurgent
+
 ## Strengths
 * cheap IEDs and tripwire mines
 * cheap AI units

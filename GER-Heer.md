@@ -1,3 +1,10 @@
+Rifle: G36KV  
+Handgun: M9  
+LMG: FN Minimi  
+Launcher: M136  
+Camo Woodland: Flecktarn  
+Camo Desert: Tropentarn
+
 ## Strengths
 * overall strong vehicles
 * best vehicle MG in the game (Dingo MG3)

@@ -1,3 +1,10 @@
+Rifle: Scorpion Evo 9mm  
+Handgun: FNX 45  
+LMG: M27 IAR  
+Launcher: M72A7  
+Camo Woodland: Black Operator  
+Camo Desert: Black Operator
+
 ## Strengths
 * access to the most versatile helicopter (MELB)
 * default loadouts with suppressors and nightvision
