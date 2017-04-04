@@ -17,6 +17,8 @@ type              | Sets what type of civilians will spawn. Can be "mediterranea
 isWoodland        | Sets if players will wear woodland or desert camo.
 spawnPosBlu       | This is just a dummy position that players will be placed at on mission start before the game begins. Preferably a secluded and flat piece of land.
 spawnPosOpf       | Same as spawnPosBlu. Should be a few hundred meters away though.
+previewCamPos     | Position for weather preview camera during spawn selection.
+previewCamTarget  | Target position for weather preview camera.
 locationBlacklist | A list of all locations on the map that should not be available for the OPFOR commander.
 
 ### Example
