@@ -32,30 +32,7 @@ These optional addons give civilians a lot more variety:
 * The AI units that some factions can buy are balanced around [ASR AI](http://forums.bistudio.com/showthread.php?173515-Asr-ai-3)'s default settings.
 
 ## Maps
-These maps are currently configured. If you would like to add your own map, see [[building from source]].
-
-display name     | world name
------------------|-----------------
-Altis            | Altis
-Beketov          | Beketov
-Chernarus        | Chernarus
-Chernarus Summer | Chernarus_Summer
-Chernarus Winter | Chernarus_winter
-Ramahdi          | Intro
-Falluhjah        | fallujah
-Fata             | fata
-Celle            | mbg_celle2
-Porto            | Porto
-Stratis          | Stratis
-United Sarahni   | Sara_dbe1
-Shapur           | Shapur_BAF
-Takistan         | Takistan
-Tanoa            | Tanoa
-Utes             | utes
-Valtatie 5       | vt5
-Bystrica         | Woodland_ACR
-Zargabad         | Zargabad
-
+This mission is using `grad-islandconfig`. You can use all maps that have a configuration in [cfgGradIslands.hpp](https://github.com/gruppe-adler/grad-islandconfig/blob/master/cfgGradIslands.hpp) (see displayName).
 
 ## Credits
 ### Creative Commons
