@@ -22,6 +22,7 @@ Camo Desert: __Black Operator__
 ## Dependencies
 These addons are needed to run this faction:
 * [CUP Vehicles](https://forums.bistudio.com/topic/179326-community-upgrade-project-cup/)
+* [NIArms](https://steamcommunity.com/sharedfiles/filedetails/?id=1208517358)
 
 ## Pictures
 ![](https://i.imgur.com/Wz7PXIj.jpg)
